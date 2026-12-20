@@ -5,6 +5,7 @@ import {
   Calculator, IndianRupee, Percent, CalendarDays,
   RotateCcw, Wallet, TrendingUp, Download, SlidersHorizontal
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 const currency = new Intl.NumberFormat('en-IN', {
   style: 'currency',
@@ -423,6 +424,7 @@ export default function App() {
       <footer>
         EMI estimates are indicative. Actual lender calculations may vary due to fees, dates, and loan terms.
       </footer>
+      <Analytics />
     </main>
   );
 }
